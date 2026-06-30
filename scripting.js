@@ -1,4 +1,3 @@
-
 // NAVIGATION
 const sections = document.querySelectorAll('.section');
 const navLinks = document.querySelectorAll('.nav-links a');
@@ -30,7 +29,6 @@ document.querySelectorAll('a[href^="#"]').forEach(anchor => {
     });
 });
 
-
 // PROJECTS
 document.addEventListener('DOMContentLoaded', function() {
     console.log('DOM loaded, initializing projects...');
@@ -43,9 +41,7 @@ document.addEventListener('DOMContentLoaded', function() {
     };
 
     console.log('Project Cards found:', projectCards.length);
-    console.log('Featured Projects:', featuredProjects);
 
-    // Project Switching 
     projectCards.forEach(card => {
         card.addEventListener('click', function() {
             const projectId = this.dataset.project;
@@ -58,25 +54,19 @@ document.addEventListener('DOMContentLoaded', function() {
                 }
             });
 
-            
             const selectedProject = featuredProjects[projectId];
             if (selectedProject) {
                 selectedProject.style.display = 'block';
-                // Force reflow
                 void selectedProject.offsetWidth;
                 selectedProject.classList.add('active');
 
-               
                 setTimeout(() => {
                     selectedProject.scrollIntoView({ behavior: 'smooth', block: 'start' });
                 }, 100);
-            } else {
-                console.log('Project not found:', projectId);
             }
         });
     });
 
-    // Default Project on Load 
     const defaultProject = featuredProjects['cyberpsycho'];
     if (defaultProject) {
         defaultProject.style.display = 'block';
@@ -85,12 +75,10 @@ document.addEventListener('DOMContentLoaded', function() {
         }, 100);
     }
 
-    // VIDEOS 
     document.querySelectorAll('video').forEach(video => {
         video.play().catch(() => {});
     });
 
-    // SOCIAL LINKS 
     document.querySelectorAll('.social-link').forEach(link => {
         link.addEventListener('click', function(e) {
             console.log(`Opening: ${this.textContent}`);

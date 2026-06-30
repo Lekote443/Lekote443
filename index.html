@@ -4,273 +4,278 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>LEKOTE LIPHOLO · Game Designer</title>
+    
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- Custom CSS (loads after Bootstrap) -->
     <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
 
-    <!--BACKGROUND EFFECTS -->
+    <!-- BACKGROUND EFFECTS -->
     <div class="bg-scanline"></div>
     <div class="bg-grid"></div>
     <div class="bg-glow"></div>
 
     <!-- NAVBAR -->
-    <nav class="navbar">
-        <div class="logo">LEKOTE LIPHOLO</div>
-        <ul class="nav-links">
-            <li><a href="#home" class="active">HOME</a></li>
-            <li><a href="#work">WORK</a></li>
-            <li><a href="#about">ABOUT</a></li>
-            <li><a href="#contact">CONTACT</a></li>
-        </ul>
-        <div class="nav-status">
-            <span class="status-dot"></span>
-            SYSTEM ONLINE
+    <nav class="navbar custom-navbar fixed-top">
+        <div class="container-fluid px-4">
+            <div class="logo">LEKOTE LIPHOLO</div>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navMenu">
+                <ul class="navbar-nav ms-auto nav-links">
+                    <li class="nav-item"><a href="#home" class="nav-link active">HOME</a></li>
+                    <li class="nav-item"><a href="#work" class="nav-link">WORK</a></li>
+                    <li class="nav-item"><a href="#about" class="nav-link">ABOUT</a></li>
+                    <li class="nav-item"><a href="#contact" class="nav-link">CONTACT</a></li>
+                </ul>
+                <div class="nav-status">
+                    <span class="status-dot"></span>
+                    SYSTEM ONLINE
+                </div>
+            </div>
         </div>
     </nav>
 
     <!-- HOME -->
     <section id="home" class="section home-section">
-        <div class="hero-container">
-            <div class="hero-left">
-                <div class="hero-badge">PORTFOLIO V1.0</div>
-                <div class="hero-user">USER: LEKOTE</div>
-                <h1>
-                    <span class="greeting">HI, I'M</span>
-                    <span class="name">LEKOTE</span>
-                    <span class="name-highlight">LIPHOLO</span>
-                </h1>
-                <h2>GAME DESIGNER • 3D ARTIST • LEVEL DESIGNER</h2>
-                <p>
-                    I create immersive gameplay experiences, interactive worlds and engaging systems 
-                    using Unity, C#, and Blender. I'm passionate about turning ideas into extraordinary games.
-                </p>
-                <div class="hero-cta">
-                    <a href="#work" class="btn-primary">VIEW PROJECTS</a>
-                    <a href="CV Updated.pdf" download class="btn-secondary">DOWNLOAD RESUME</a>
+        <div class="container">
+            <div class="row align-items-center hero-container">
+                <div class="col-lg-6 hero-left">
+                    <div class="hero-badge">PORTFOLIO V1.0</div>
+                    <div class="hero-user">USER: LEKOTE</div>
+                    <h1>
+                        <span class="greeting">HI, I'M</span>
+                        <span class="name">LEKOTE</span>
+                        <span class="name-highlight">LIPHOLO</span>
+                    </h1>
+                    <h2>GAME DESIGNER • 3D ARTIST • LEVEL DESIGNER</h2>
+                    <p>
+                        I create immersive gameplay experiences, interactive worlds and engaging systems 
+                        using Unity, C#, and Blender. I'm passionate about turning ideas into extraordinary games.
+                    </p>
+                    <div class="hero-cta">
+                        <a href="#work" class="btn-primary">VIEW PROJECTS</a>
+                        <a href="CV Updated.pdf" download class="btn-secondary">DOWNLOAD RESUME</a>
+                    </div>
                 </div>
-            </div>
-            <div class="hero-right">
-                <div class="profile-container">
-                    <div class="profile-ring"></div>
-                    <img src="Profile.jpeg" alt="Lekote Lipholo" class="hero-profile" />
-                    <div class="profile-status">
-                        <span class="status-dot"></span>
-                        SYSTEM STATUS: ONLINE
+                <div class="col-lg-6 hero-right text-center">
+                    <div class="profile-container">
+                        <div class="profile-ring"></div>
+                        <img src="Profile.jpeg" alt="Lekote Lipholo" class="hero-profile" />
+                        <div class="profile-status">
+                            <span class="status-dot"></span>
+                            SYSTEM STATUS: ONLINE
+                        </div>
                     </div>
                 </div>
             </div>
-        </div>
 
-        <div class="quick-nav">
-            <div class="quick-item">
-                <span class="quick-number">01</span>
-                <span class="quick-label">HOME</span>
-            </div>
-            <div class="quick-item">
-                <span class="quick-number">02</span>
-                <span class="quick-label">WORK</span>
-            </div>
-            <div class="quick-item">
-                <span class="quick-number">03</span>
-                <span class="quick-label">ABOUT</span>
-            </div>
-            <div class="quick-item">
-                <span class="quick-number">04</span>
-                <span class="quick-label">CONTACT</span>
+            <div class="row quick-nav justify-content-center">
+                <div class="col-auto quick-item">
+                    <span class="quick-number">01</span>
+                    <span class="quick-label">HOME</span>
+                </div>
+                <div class="col-auto quick-item">
+                    <span class="quick-number">02</span>
+                    <span class="quick-label">WORK</span>
+                </div>
+                <div class="col-auto quick-item">
+                    <span class="quick-number">03</span>
+                    <span class="quick-label">ABOUT</span>
+                </div>
+                <div class="col-auto quick-item">
+                    <span class="quick-number">04</span>
+                    <span class="quick-label">CONTACT</span>
+                </div>
             </div>
         </div>
     </section>
 
     <!-- WORK -->
     <section id="work" class="section work-section">
-        <div class="section-header">
-            <h2>FEATURED PROJECTS</h2>
-            <div class="header-line"></div>
-        </div>
+        <div class="container">
+            <div class="section-header text-center">
+                <h2>FEATURED PROJECTS</h2>
+                <div class="header-line mx-auto"></div>
+            </div>
 
-        <!-- Project Grid -->
-        <div class="project-grid">
-            <!-- Project 1 CyberPsycho -->
-            <div class="project-card" data-project="cyberpsycho">
-                <div class="project-thumbnail">
-                    <video autoplay muted loop playsinline>
-                        <source src="CyberPysco game.mp4" type="video/mp4">
-                    </video>
-                    <div class="project-overlay">
-                        <span class="project-tag">FEATURED</span>
+            <div class="row project-grid g-4">
+                <!-- Project 1 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="project-card" data-project="cyberpsycho">
+                        <div class="project-thumbnail">
+                            <video autoplay muted loop playsinline>
+                                <source src="CyberPysco game.mp4" type="video/mp4">
+                            </video>
+                            <div class="project-overlay">
+                                <span class="project-tag">FEATURED</span>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <h3>CYBERPSYCHO</h3>
+                            <p>SURVIVAL HORROR SHOOTER</p>
+                        </div>
                     </div>
                 </div>
-                <div class="project-info">
-                    <h3>CYBERPSYCHO</h3>
-                    <p>SURVIVAL HORROR SHOOTER</p>
+
+                <!-- Project 2 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="project-card" data-project="gunja">
+                        <div class="project-thumbnail">
+                            <video autoplay muted loop playsinline>
+                                <source src="GunnnJA.mp4" type="video/mp4">
+                            </video>
+                            <div class="project-overlay"></div>
+                        </div>
+                        <div class="project-info">
+                            <h3>GUNJA</h3>
+                            <p>HORROR FPS PROTOTYPE</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="project-card" data-project="hells-horizon">
+                        <div class="project-thumbnail">
+                            <video autoplay muted loop playsinline>
+                                <source src="HellsHorizon.mp4" type="video/mp4">
+                            </video>
+                            <div class="project-overlay"></div>
+                        </div>
+                        <div class="project-info">
+                            <h3>HELL'S HORIZON</h3>
+                            <p>2D SURVIVAL ROGUELIKE</p>
+                        </div>
+                    </div>
                 </div>
             </div>
 
-            <!-- Project 2: GUNja -->
-            <div class="project-card" data-project="gunja">
-                <div class="project-thumbnail">
-                    <video autoplay muted loop playsinline>
-                        <source src="GunnnJA.mp4" type="video/mp4">
-                    </video>
-                    <div class="project-overlay"></div>
-                </div>
-                <div class="project-info">
-                    <h3>GUNJA</h3>
-                    <p>HORROR FPS PROTOTYPE</p>
-                </div>
-            </div>
-
-            <!-- Project 3 Hell's Horizon -->
-            <div class="project-card" data-project="hells-horizon">
-                <div class="project-thumbnail">
-                    <video autoplay muted loop playsinline>
-                        <source src="HellsHorizon.mp4" type="video/mp4">
-                    </video>
-                    <div class="project-overlay"></div>
-                </div>
-                <div class="project-info">
-                    <h3>HELL'S HORIZON</h3>
-                    <p>2D SURVIVAL ROGUELIKE</p>
-                </div>
-            </div>
-        </div>
-
-        <!-- Project Detail: CyberPsycho -->
-        <div id="project-cyberpsycho" class="featured-project">
-            <div class="featured-content">
-                <div class="featured-media">
-                    <video autoplay muted loop playsinline>
-                        <source src="CyberPysco game.mp4" type="video/mp4">
-                    </video>
-                    <div class="video-controls">
-                        <span>0:00 / 1:28</span>
+            <!-- Project Details -->
+            <div id="project-cyberpsycho" class="featured-project">
+                <div class="featured-content">
+                    <div class="featured-media">
+                        <div class="video-wrapper">
+                            <iframe src="https://www.youtube.com/embed/VBJV1CfACks" title="CyberPsycho" frameborder="0" allowfullscreen></iframe>
+                        </div>
+                        <div class="video-controls">
+                            <span>YouTube Video</span>
+                        </div>
                     </div>
-                </div>
-                <div class="featured-info">
-                    <div class="featured-tag">FEATURED PROJECT</div>
-                    <h2>CYBERPSYCHO</h2>
-                    <h3>SURVIVAL HORROR SHOOTER</h3>
-                    <p>
-                        You are a Cyber Psycho, a human pushed beyond the edge of sanity by illegal 
-                        cybernetic augmentation. Militech's elite forces have been deployed to eliminate 
-                        you. Hold on to your sanity long enough to break free or let the psychosis 
-                        consume you entirely.
-                    </p>
-                    <div class="featured-tech">
-                        <span>UNITY</span>
-                        <span>C#</span>
-                        <span>BLENDER</span>
-                        <span>VISUAL EFFECTS</span>
-                    </div>
-                    <div class="featured-buttons">
-                        <a href="https://internationalhotelschool-my.sharepoint.com/:f:/g/personal/100922678_stu_sae_edu_za/IgDwtU1813nYRKE1ebtoprwEAZGUZjqnoIW1V4JAEHtH7fo?e=kPgxK8" target="_blank" class="btn-primary">VIEW PROJECT</a>
-                   
+                    <div class="featured-info">
+                        <div class="featured-tag">FEATURED PROJECT</div>
+                        <h2>CYBERPSYCHO</h2>
+                        <h3>SURVIVAL HORROR SHOOTER</h3>
+                        <p>You are a Cyber Psycho, a human pushed beyond the edge of sanity by illegal cybernetic augmentation. Militech's elite forces have been deployed to eliminate you. Hold on to your sanity long enough to break free or let the psychosis consume you entirely.</p>
+                        <div class="featured-tech">
+                            <span>UNITY</span>
+                            <span>C#</span>
+                            <span>BLENDER</span>
+                            <span>VISUAL EFFECTS</span>
+                        </div>
+                        <div class="featured-buttons">
+                            <a href="https://youtu.be/VBJV1CfACks" target="_blank" class="btn-primary">WATCH ON YOUTUBE</a>
+                            <a href="https://github.com/Lekote443/CyberPsycho" target="_blank" class="btn-secondary">GITHUB</a>
+                        </div>
                     </div>
                 </div>
             </div>
-        </div>
 
-        <!-- Project Detail GUNja -->
-        <div id="project-gunja" class="featured-project" style="display: none;">
-            <div class="featured-content">
-                <div class="featured-media">
-                    <video autoplay muted loop playsinline>
-                        <source src="GunnnJA.mp4" type="video/mp4">
-                    </video>
-                    <div class="video-controls">
-                        <span>0:00 / 1:28</span>
+            <div id="project-gunja" class="featured-project" style="display: none;">
+                <div class="featured-content">
+                    <div class="featured-media">
+                        <div class="video-wrapper">
+                            <iframe src="https://www.youtube.com/embed/8fiUxgKf-po" title="GUNja" frameborder="0" allowfullscreen></iframe>
+                        </div>
+                        <div class="video-controls">
+                            <span>YouTube Video</span>
+                        </div>
                     </div>
-                </div>
-                <div class="featured-info">
-                    <div class="featured-tag">FEATURED PROJECT</div>
-                    <h2 style="color: #ff3b3b;">GUNJA</h2>
-                    <h3>PSYCHOLOGICAL HORROR FPS</h3>
-                    <p>
-                        GUNja is a psychological horror FPS prototype that pushes the boundaries of 
-                        atmospheric storytelling. Navigate through a twisted reality where nothing is 
-                        as it seems, and your own sanity becomes your greatest enemy.
-                    </p>
-                    <div class="featured-tech">
-                        <span>UNITY</span>
-                        <span>C#</span>
-                        <span>BLENDER</span>
-                        <span>POST-PROCESSING</span>
-                    </div>
-                    <div class="featured-buttons">
-                        <a href="https://internationalhotelschool-my.sharepoint.com/:f:/g/personal/100922678_stu_sae_edu_za/IgCJrN4dLGZyQJSdzVksS6AgAeG_RHuINkr9ZfD37qNjJNU?e=79X48p" target="_blank" class="btn-primary">VIEW PROJECT</a>
-                    
+                    <div class="featured-info">
+                        <div class="featured-tag">FEATURED PROJECT</div>
+                        <h2 style="color: #ff3b3b;">GUNJA</h2>
+                        <h3>PSYCHOLOGICAL HORROR FPS</h3>
+                        <p>GUNja is a psychological horror FPS prototype that pushes the boundaries of atmospheric storytelling. Navigate through a twisted reality where nothing is as it seems, and your own sanity becomes your greatest enemy.</p>
+                        <div class="featured-tech">
+                            <span>UNITY</span>
+                            <span>C#</span>
+                            <span>BLENDER</span>
+                            <span>POST-PROCESSING</span>
+                        </div>
+                        <div class="featured-buttons">
+                            <a href="https://youtu.be/8fiUxgKf-po" target="_blank" class="btn-primary">WATCH ON YOUTUBE</a>
+                            <a href="https://github.com/Lekote443/GUNja" target="_blank" class="btn-secondary">GITHUB</a>
+                        </div>
                     </div>
                 </div>
             </div>
-        </div>
 
-        <!-- Project Detail Hell's Horizon -->
-        <div id="project-hells-horizon" class="featured-project" style="display: none;">
-            <div class="featured-content">
-                <div class="featured-media">
-                    <video autoplay muted loop playsinline>
-                        <source src="HellsHorizon.mp4" type="video/mp4">
-                    </video>
-                    <div class="video-controls">
-                        <span>0:00 / 1:28</span>
+            <div id="project-hells-horizon" class="featured-project" style="display: none;">
+                <div class="featured-content">
+                    <div class="featured-media">
+                        <div class="video-wrapper">
+                            <iframe src="https://www.youtube.com/embed/ImnNlYhB44Q" title="Hell's Horizon" frameborder="0" allowfullscreen></iframe>
+                        </div>
+                        <div class="video-controls">
+                            <span>YouTube Video</span>
+                        </div>
                     </div>
-                </div>
-                <div class="featured-info">
-                    <div class="featured-tag">FEATURED PROJECT</div>
-                    <h2 style="color: #ff9a00;">HELL'S HORIZON</h2>
-                    <h3>2D SURVIVAL ROGUELIKE</h3>
-                    <p>
-                        Hell's Horizon is a 2D survival roguelike that challenges players to survive 
-                        endless waves of demons. With a focus on optimization and scalable enemy systems, 
-                        this project demonstrates my ability to create engaging gameplay loops inspired 
-                        by games like Vampire Survivors.
-                    </p>
-                    <div class="featured-tech">
-                        <span>UNITY</span>
-                        <span>C#</span>
-                        <span>PROCEDURAL</span>
-                        <span>OPTIMIZATION</span>
-                    </div>
-                    <div class="featured-buttons">
-                        <a href="https://internationalhotelschool-my.sharepoint.com/:f:/g/personal/100922678_stu_sae_edu_za/IgDBbOQ4GiIBQabFE5jaJkspASL1fYZBOwyvyrUH-w1tPDY?e=qVfYTR" target="_blank" class="btn-primary">VIEW PROJECT</a>
-                      
+                    <div class="featured-info">
+                        <div class="featured-tag">FEATURED PROJECT</div>
+                        <h2 style="color: #ff9a00;">HELL'S HORIZON</h2>
+                        <h3>2D SURVIVAL ROGUELIKE</h3>
+                        <p>Hell's Horizon is a 2D survival roguelike that challenges players to survive endless waves of demons. With a focus on optimization and scalable enemy systems, this project demonstrates my ability to create engaging gameplay loops inspired by games like Vampire Survivors.</p>
+                        <div class="featured-tech">
+                            <span>UNITY</span>
+                            <span>C#</span>
+                            <span>PROCEDURAL</span>
+                            <span>OPTIMIZATION</span>
+                        </div>
+                        <div class="featured-buttons">
+                            <a href="https://youtu.be/ImnNlYhB44Q" target="_blank" class="btn-primary">WATCH ON YOUTUBE</a>
+                            <a href="https://github.com/Lekote443/HellsHorizon" target="_blank" class="btn-secondary">GITHUB</a>
+                        </div>
                     </div>
                 </div>
             </div>
         </div>
     </section>
 
-    <!--ABOUT -->
+    <!-- ABOUT -->
     <section id="about" class="section about-section">
-        <div class="about-container">
-            <div class="about-header">
+        <div class="container">
+            <div class="about-header text-center">
                 <h2>ABOUT ME</h2>
-                <div class="header-line"></div>
+                <div class="header-line mx-auto"></div>
             </div>
-            <div class="about-content">
-                <div class="about-text">
+            <div class="row about-content align-items-center">
+                <div class="col-lg-6 about-text">
                     <p>
                         I'm a South African game designer who is most passionate about telling a story through games.
                         I love creating games that feel good and play good because I believe that
                         video games tell better stories than any form of media and that's why I'm really obsessed with making them.
                         My favourite genre to play is action and strategic games.
                     </p>
-                    <div class="about-stats">
-                        <div class="stat">
+                    <div class="row about-stats g-3">
+                        <div class="col-4 stat">
                             <span class="stat-number">3+</span>
                             <span class="stat-label">PROJECTS</span>
                         </div>
-                        <div class="stat">
+                        <div class="col-4 stat">
                             <span class="stat-number">3</span>
                             <span class="stat-label">GAME JAMS</span>
                         </div>
-                        <div class="stat">
+                        <div class="col-4 stat">
                             <span class="stat-number">3</span>
-                            <span class="stat-label">YEAR EXPERIENCE</span>
+                            <span class="stat-label">YEAR EXP</span>
                         </div>
                     </div>
                 </div>
-                <div class="about-skills">
+                <div class="col-lg-6 about-skills">
                     <div class="skill-bar">
                         <span class="skill-name">UNITY</span>
                         <div class="skill-progress"><div class="skill-fill" style="width: 85%"></div></div>
@@ -292,89 +297,88 @@
         </div>
     </section>
 
-    <!--CONTACT -->
+    <!-- CONTACT -->
     <section id="contact" class="section contact-section">
-        <div class="contact-container">
-            <h2>CONTACT</h2>
-            <div class="contact-info">
-                <div class="contact-item">
-                    <span class="contact-label">EMAIL</span>
-                    <span class="contact-value">
-                        <a href="mailto:lekotelipholo1@gmail.com" style="color: #00ffd0; text-decoration: none;">lekotelipholo1@gmail.com</a>
-                    </span>
+        <div class="container">
+            <div class="contact-container text-center">
+                <h2>CONTACT</h2>
+                <div class="row contact-info justify-content-center g-3">
+                    <div class="col-md-4">
+                        <div class="contact-item">
+                            <span class="contact-label">EMAIL</span>
+                            <span class="contact-value">
+                                <a href="mailto:lekotelipholo1@gmail.com">lekotelipholo1@gmail.com</a>
+                            </span>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="contact-item">
+                            <span class="contact-label">GITHUB</span>
+                            <span class="contact-value">
+                                <a href="https://github.com/Lekote443" target="_blank">Lekote443</a>
+                            </span>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="contact-item">
+                            <span class="contact-label">LOCATION</span>
+                            <span class="contact-value">South Africa</span>
+                        </div>
+                    </div>
                 </div>
-                <div class="contact-item">
-                    <span class="contact-label">GITHUB</span>
-                    <span class="contact-value">
-                        <a href="https://github.com/Lekote443" target="_blank" style="color: #00ffd0; text-decoration: none;">Lekote443</a>
-                    </span>
+                <div class="social-links">
+                    <a href="https://linkedin.com/in/lekote-lipholo-0421112b0" target="_blank" class="social-link">LINKEDIN</a>
+                    <a href="https://www.instagram.com/1slice_of_bread/" target="_blank" class="social-link">Instagram</a>
+                    <a href="https://thebreadkingslastloaf.itch.io" target="_blank" class="social-link">ITCH.IO</a>
+                    <a href="https://youtube.com/@thebreadkingthebreadking4102" target="_blank" class="social-link">YOUTUBE</a>
                 </div>
-                <div class="contact-item">
-                    <span class="contact-label">LOCATION</span>
-                    <span class="contact-value">South Africa</span>
-                </div>
-            </div>
-            <div class="social-links">
-                <a href="https://linkedin.com/in/lekote-lipholo-0421112b0" target="_blank" class="social-link">LINKEDIN</a>
-                <a href="https://www.instagram.com/1slice_of_bread/" target="_blank" class="social-link">Instagram</a>
-                <a href="https://thebreadkingslastloaf.itch.io" target="_blank" class="social-link">ITCH.IO</a>
-                <a href="https://youtube.com/@thebreadkingthebreadking4102?si=uFhdRrFMrC1XGl28" target="_blank" class="social-link">YOUTUBE</a>
             </div>
         </div>
     </section>
 
     <!-- FOOTER -->
-    <footer class="footer">
-        <p>© 2024 LEKOTE LIPHOLO. ALL RIGHTS RESERVED.</p>
+    <footer class="footer text-center">
+        <p>© 2026 LEKOTE LIPHOLO. ALL RIGHTS RESERVED.</p>
     </footer>
 
+    
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    
+  
     <script>
-        (function() {
-            'use strict';
+        // NAVIGATION
+        const sections = document.querySelectorAll('.section');
+        const navLinks = document.querySelectorAll('.nav-links .nav-link');
 
-            const sections = document.querySelectorAll('.section');
-            const navLinks = document.querySelectorAll('.nav-links a');
-            let ticking = false;
-
-            window.addEventListener('scroll', function() {
-                if (!ticking) {
-                    window.requestAnimationFrame(function() {
-                        let current = '';
-                        const scrollY = window.scrollY;
-                        
-                        sections.forEach(section => {
-                            const sectionTop = section.offsetTop - 100;
-                            if (scrollY >= sectionTop) {
-                                current = section.getAttribute('id');
-                            }
-                        });
-
-                        navLinks.forEach(link => {
-                            link.classList.remove('active');
-                            if (link.getAttribute('href') === '#' + current) {
-                                link.classList.add('active');
-                            }
-                        });
-                        
-                        ticking = false;
-                    });
-                    ticking = true;
+        window.addEventListener('scroll', () => {
+            let current = '';
+            sections.forEach(section => {
+                const sectionTop = section.offsetTop - 100;
+                if (window.scrollY >= sectionTop) {
+                    current = section.getAttribute('id');
                 }
             });
 
-            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-                anchor.addEventListener('click', function(e) {
-                    e.preventDefault();
-                    const target = document.querySelector(this.getAttribute('href'));
-                    if (target) {
-                        target.scrollIntoView({ 
-                            behavior: 'smooth',
-                            block: 'start'
-                        });
-                    }
-                });
+            navLinks.forEach(link => {
+                link.classList.remove('active');
+                if (link.getAttribute('href') === '#' + current) {
+                    link.classList.add('active');
+                }
             });
+        });
 
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({ behavior: 'smooth' });
+                }
+            });
+        });
+
+        // PROJECTS
+        document.addEventListener('DOMContentLoaded', function() {
             const projectCards = document.querySelectorAll('.project-card');
             const featuredProjects = {
                 'cyberpsycho': document.getElementById('project-cyberpsycho'),
@@ -382,37 +386,26 @@
                 'hells-horizon': document.getElementById('project-hells-horizon')
             };
 
-    
             projectCards.forEach(card => {
                 card.addEventListener('click', function() {
                     const projectId = this.dataset.project;
- 
+
                     Object.values(featuredProjects).forEach(project => {
                         if (project) {
+                            project.style.display = 'none';
                             project.classList.remove('active');
-                            setTimeout(() => {
-                                project.style.display = 'none';
-                            }, 300);
                         }
                     });
 
-                 
                     const selectedProject = featuredProjects[projectId];
                     if (selectedProject) {
+                        selectedProject.style.display = 'block';
+                        void selectedProject.offsetWidth;
+                        selectedProject.classList.add('active');
+
                         setTimeout(() => {
-                            selectedProject.style.display = 'block';
-                          
-                            void selectedProject.offsetWidth;
-                            selectedProject.classList.add('active');
-                            
-                         
-                            setTimeout(() => {
-                                selectedProject.scrollIntoView({ 
-                                    behavior: 'smooth', 
-                                    block: 'start' 
-                                });
-                            }, 100);
-                        }, 350);
+                            selectedProject.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                        }, 100);
                     }
                 });
             });
@@ -422,19 +415,11 @@
                 defaultProject.style.display = 'block';
                 setTimeout(() => {
                     defaultProject.classList.add('active');
-                }, 200);
+                }, 100);
             }
-  
+
             document.querySelectorAll('video').forEach(video => {
-                const playPromise = video.play();
-                if (playPromise !== undefined) {
-                    playPromise.catch(() => {
-                       
-                        video.addEventListener('click', function() {
-                            this.play();
-                        });
-                    });
-                }
+                video.play().catch(() => {});
             });
 
             document.querySelectorAll('.social-link').forEach(link => {
@@ -442,22 +427,7 @@
                     console.log('Opening: ' + this.textContent);
                 });
             });
-
-            console.log('Resume download ready - using HTML download attribute');
-
-            
-            const profileRing = document.querySelector('.profile-ring');
-            if (profileRing) {
-                
-                document.querySelector('.profile-container')?.addEventListener('mouseenter', function() {
-                    profileRing.style.animationDuration = '10s';
-                });
-                document.querySelector('.profile-container')?.addEventListener('mouseleave', function() {
-                    profileRing.style.animationDuration = '20s';
-                });
-            }
-        })();
+        });
     </script>
-
 </body>
 </html>
